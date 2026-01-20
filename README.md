@@ -1,6 +1,6 @@
 ## It's Me FaizZz 👋
 
-![FaizZzhue](img/github-header-banner.png)
+<!-- ![FaizZzhue](img/github-header-banner.png) -->
 
 an enthusiastic Information Systems student at Universitas Multi Data Palembang with a strong interest in Front-End Web Development (FE). Passionate about building user-friendly, visually engaging web interfaces, I’m continuously learning HTML, CSS, JavaScript, and modern frameworks React, Tailwindcss to sharpen my skills.
 
