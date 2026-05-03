@@ -2,7 +2,7 @@
 
 <!-- ![FaizZzhue](img/github-header-banner.png) -->
 
-an enthusiastic Information Systems student at Universitas Multi Data Palembang with a strong interest in Front-End Web Development (FE). Passionate about building user-friendly, visually engaging web interfaces, I’m continuously learning HTML, CSS, JavaScript, and modern frameworks React, Tailwindcss to sharpen my skills.
+An enthusiastic Information Systems student at Universitas Multi Data Palembang with a strong interest in Full Stack Web Development, passionate about building user-friendly and visually engaging web interfaces while continuously sharpening my skills.
 
 ### Tech Stack
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,py,java,react,vite,next,ts,tailwind,dart,flutter&theme=dark)](https://skillicons.dev)
